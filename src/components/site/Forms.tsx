@@ -1,6 +1,7 @@
 import { useState, type FormEvent, type ReactNode } from "react";
 import { useServerFn } from "@tanstack/react-start";
-import { CheckCircle2, Loader2, AlertCircle, ArrowRight } from "lucide-react";
+import * as SelectPrimitive from "@radix-ui/react-select";
+import { Check, CheckCircle2, ChevronDown, Loader2, AlertCircle, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { submitApplication, submitCareers, submitEnquiry, submitNewsletter } from "@/lib/forms.functions";
 import type { EnquiryCategory } from "@/content/site";
