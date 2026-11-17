@@ -1,6 +1,7 @@
 import { useState, type FormEvent, type ReactNode } from "react";
 import { useServerFn } from "@tanstack/react-start";
-import { CheckCircle2, Loader2, AlertCircle, ArrowRight } from "lucide-react";
+import * as SelectPrimitive from "@radix-ui/react-select";
+import { Check, CheckCircle2, ChevronDown, Loader2, AlertCircle, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { submitApplication, submitCareers, submitEnquiry, submitNewsletter } from "@/lib/forms.functions";
 import type { EnquiryCategory } from "@/content/site";
@@ -25,6 +26,68 @@ function Field({ id, label, required, error, children }: { id: string; label: st
         </p>
       )}
     </div>
+  );
+}
+
+type SelectOption = { value: string; label: string };
+
+function NiceSelect({
+  id,
+  name,
+  placeholder,
+  options,
+  required = false,
+  invalid = false,
+  describedBy,
+  defaultValue,
+}: {
+  id: string;
+  name: string;
+  placeholder: string;
+  options: SelectOption[];
+  required?: boolean;
+  invalid?: boolean;
+  describedBy?: string | undefined;
+  defaultValue?: string | undefined;
+}) {
+  return (
+    <SelectPrimitive.Root name={name} required={required} {...(defaultValue !== undefined ? { defaultValue } : {})}>
+      <SelectPrimitive.Trigger
+        id={id}
+        aria-invalid={invalid || undefined}
+        aria-describedby={describedBy}
+        className="nice-select flex w-full cursor-pointer items-center justify-between gap-3 border border-input text-left text-foreground outline-none transition-colors data-[placeholder]:text-muted-foreground [&>span:first-child]:truncate"
+      >
+        <SelectPrimitive.Value placeholder={placeholder} />
+        <SelectPrimitive.Icon asChild>
+          <ChevronDown className="h-5 w-5 shrink-0 text-muted-foreground" aria-hidden="true" />
+        </SelectPrimitive.Icon>
+      </SelectPrimitive.Trigger>
+      <SelectPrimitive.Portal>
+        <SelectPrimitive.Content
+          position="popper"
+          sideOffset={6}
+          className="z-[70] max-h-72 w-[var(--radix-select-trigger-width)] overflow-hidden rounded-lg border border-border bg-card shadow-card"
+        >
+          <SelectPrimitive.Viewport className="p-1.5">
+            {options.map((o) => (
+              <SelectPrimitive.Item
+                key={o.value}
+                value={o.value}
+                className="relative flex cursor-pointer select-none items-center rounded-md py-2.5 pl-10 pr-3 text-sm text-foreground outline-none transition-colors data-[disabled]:pointer-events-none data-[highlighted]:bg-mint data-[highlighted]:text-olive-deep data-[state=checked]:font-semibold data-[disabled]:opacity-50"
+              >
+                <span className="absolute left-3 flex h-4 w-4 items-center justify-center">
+                  <SelectPrimitive.ItemIndicator>
+                    <Check className="h-4 w-4 text-sec" aria-hidden="true" />
+                  </SelectPrimitive.ItemIndicator>
+                </span>
+                <SelectPrimitive.ItemText>{o.label}</SelectPrimitive.ItemText>
+              </SelectPrimitive.Item>
+            ))}
+          </SelectPrimitive.Viewport>
+        </SelectPrimitive.Content>
+      </SelectPrimitive.Portal>
+    </SelectPrimitive.Root>
   );
 }
 
@@ -90,6 +153,7 @@ export function EnquiryForm({ defaultCategory = "admissions", plain = false }: {
   const send = useServerFn(submitEnquiry);
   const [status, setStatus] = useState<Status>({ state: "idle" });
   const [errors, setErrors] = useState<Errs>({});
+  const [formKey, setFormKey] = useState(0);
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -120,7 +184,7 @@ export function EnquiryForm({ defaultCategory = "admissions", plain = false }: {
       });
       if (res.ok) {
         setStatus({ state: "done" });
-        form.reset();
+        setFormKey((k) => k + 1);
       } else setStatus({ state: "error", message: res.error });
     } catch {
       setStatus({ state: "error", message: "Something went wrong. Please check your details and try again." });
@@ -128,24 +192,25 @@ export function EnquiryForm({ defaultCategory = "admissions", plain = false }: {
   }
 
   return (
-    <form onSubmit={onSubmit} noValidate className="application-form relative flex flex-col gap-10">
+    <form key={formKey} onSubmit={onSubmit} noValidate className="application-form relative flex flex-col gap-10">
       <Honeypot />
       <EnquirySection plain={plain} title="Your Enquiry" subtitle="Tell us how we can help">
         <Field id="category" label="Enquiry type" required>
-          <select id="category" name="category" defaultValue={defaultCategory} className={fieldBase}>
-            <option value="admissions">Admissions enquiry</option>
-            <option value="boarding">Boarding enquiry</option>
-            <option value="general">General school office</option>
-            <option value="careers">Careers and staff enquiry</option>
-          </select>
+          <NiceSelect
+            id="category"
+            name="category"
+            placeholder="Select enquiry type"
+            defaultValue={defaultCategory}
+            options={[
+              { value: "admissions", label: "Admissions enquiry" },
+              { value: "boarding", label: "Boarding enquiry" },
+              { value: "general", label: "General school office" },
+              { value: "careers", label: "Careers and staff enquiry" },
+            ]}
+          />
         </Field>
         <Field id="formLevel" label="Form of interest">
-          <select id="formLevel" name="formLevel" defaultValue="" className={fieldBase}>
-            <option value="">Not applicable / not sure</option>
-            {FORMS.map((f) => (
-              <option key={f} value={f}>{f}</option>
-            ))}
-          </select>
+          <NiceSelect id="formLevel" name="formLevel" placeholder="Not applicable / not sure" options={FORMS.map((f) => ({ value: f, label: f }))} />
         </Field>
       </EnquirySection>
       <EnquirySection plain={plain} title="Your Details" subtitle="Your contact information">
@@ -353,6 +418,7 @@ export function ApplicationForm() {
   const send = useServerFn(submitApplication);
   const [status, setStatus] = useState<Status>({ state: "idle" });
   const [errors, setErrors] = useState<AppErrs>({});
+  const [formKey, setFormKey] = useState(0);
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -375,7 +441,7 @@ export function ApplicationForm() {
       if (res.ok) {
         setStatus({ state: "done" });
         setErrors({});
-        form.reset();
+        setFormKey((k) => k + 1);
       } else setStatus({ state: "error", message: res.error });
     } catch {
       setStatus({ state: "error", message: "Something went wrong. Please check your details and try again." });
@@ -389,15 +455,20 @@ export function ApplicationForm() {
   );
   const select = (id: string, label: string, placeholder: string, options: string[], required = false) => (
     <Field id={`ap-${id}`} label={label} required={required} error={errors[id]}>
-      <select id={`ap-${id}`} name={id} defaultValue="" required={required} className={fieldBase} aria-invalid={!!errors[id]} aria-describedby={errors[id] ? `ap-${id}-error` : undefined}>
-        <option value="">{placeholder}</option>
-        {options.map((o) => <option key={o} value={o}>{o}</option>)}
-      </select>
+      <NiceSelect
+        id={`ap-${id}`}
+        name={id}
+        placeholder={placeholder}
+        required={required}
+        invalid={!!errors[id]}
+        describedBy={errors[id] ? `ap-${id}-error` : undefined}
+        options={options.map((o) => ({ value: o, label: o }))}
+      />
     </Field>
   );
 
   return (
-    <form onSubmit={onSubmit} noValidate className="application-form relative flex flex-col gap-14">
+    <form key={formKey} onSubmit={onSubmit} noValidate className="application-form relative flex flex-col gap-14">
       <Honeypot />
       <ApplicationSection title="Parent / Guardian Details" subtitle="Your contact information" paired>
         {input("parentFirstName", "First Name", { required: true, auto: "given-name" })}

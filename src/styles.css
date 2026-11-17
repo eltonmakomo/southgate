@@ -166,6 +166,7 @@
 .application-form label[for="ap-consent"] { font-size: 12px; }
 .application-form input:not([type="checkbox"]),
 .application-form select,
+.application-form .nice-select,
 .application-form textarea {
   min-width: 0;
   border-color: var(--border);
@@ -176,10 +177,12 @@
   line-height: 1.7;
 }
 .application-form input:not([type="checkbox"]),
-.application-form select { height: 56px; }
+.application-form select,
+.application-form .nice-select { height: 56px; }
 .application-form textarea { min-height: 270px; resize: vertical; }
 .application-form input:focus-visible,
 .application-form select:focus-visible,
+.application-form .nice-select:focus-visible,
 .application-form textarea:focus-visible { border-color: var(--sec); }
 
 @utility text-hero {
