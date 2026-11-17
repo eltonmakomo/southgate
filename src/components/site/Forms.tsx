@@ -51,7 +51,7 @@ function NiceSelect({
   defaultValue?: string | undefined;
 }) {
   return (
-    <SelectPrimitive.Root name={name} required={required} defaultValue={defaultValue}>
+    <SelectPrimitive.Root name={name} required={required} {...(defaultValue !== undefined ? { defaultValue } : {})}>
       <SelectPrimitive.Trigger
         id={id}
         aria-invalid={invalid || undefined}
