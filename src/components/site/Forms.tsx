@@ -195,20 +195,21 @@ export function EnquiryForm({ defaultCategory = "admissions", plain = false }: {
       <Honeypot />
       <EnquirySection plain={plain} title="Your Enquiry" subtitle="Tell us how we can help">
         <Field id="category" label="Enquiry type" required>
-          <select id="category" name="category" defaultValue={defaultCategory} className={fieldBase}>
-            <option value="admissions">Admissions enquiry</option>
-            <option value="boarding">Boarding enquiry</option>
-            <option value="general">General school office</option>
-            <option value="careers">Careers and staff enquiry</option>
-          </select>
+          <NiceSelect
+            id="category"
+            name="category"
+            placeholder="Select enquiry type"
+            defaultValue={defaultCategory}
+            options={[
+              { value: "admissions", label: "Admissions enquiry" },
+              { value: "boarding", label: "Boarding enquiry" },
+              { value: "general", label: "General school office" },
+              { value: "careers", label: "Careers and staff enquiry" },
+            ]}
+          />
         </Field>
         <Field id="formLevel" label="Form of interest">
-          <select id="formLevel" name="formLevel" defaultValue="" className={fieldBase}>
-            <option value="">Not applicable / not sure</option>
-            {FORMS.map((f) => (
-              <option key={f} value={f}>{f}</option>
-            ))}
-          </select>
+          <NiceSelect id="formLevel" name="formLevel" placeholder="Not applicable / not sure" options={FORMS.map((f) => ({ value: f, label: f }))} />
         </Field>
       </EnquirySection>
       <EnquirySection plain={plain} title="Your Details" subtitle="Your contact information">
@@ -452,10 +453,15 @@ export function ApplicationForm() {
   );
   const select = (id: string, label: string, placeholder: string, options: string[], required = false) => (
     <Field id={`ap-${id}`} label={label} required={required} error={errors[id]}>
-      <select id={`ap-${id}`} name={id} defaultValue="" required={required} className={fieldBase} aria-invalid={!!errors[id]} aria-describedby={errors[id] ? `ap-${id}-error` : undefined}>
-        <option value="">{placeholder}</option>
-        {options.map((o) => <option key={o} value={o}>{o}</option>)}
-      </select>
+      <NiceSelect
+        id={`ap-${id}`}
+        name={id}
+        placeholder={placeholder}
+        required={required}
+        invalid={!!errors[id]}
+        describedBy={errors[id] ? `ap-${id}-error` : undefined}
+        options={options.map((o) => ({ value: o, label: o }))}
+      />
     </Field>
   );
 
