@@ -153,6 +153,7 @@ export function EnquiryForm({ defaultCategory = "admissions", plain = false }: {
   const send = useServerFn(submitEnquiry);
   const [status, setStatus] = useState<Status>({ state: "idle" });
   const [errors, setErrors] = useState<Errs>({});
+  const [formKey, setFormKey] = useState(0);
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -183,7 +184,7 @@ export function EnquiryForm({ defaultCategory = "admissions", plain = false }: {
       });
       if (res.ok) {
         setStatus({ state: "done" });
-        form.reset();
+        setFormKey((k) => k + 1);
       } else setStatus({ state: "error", message: res.error });
     } catch {
       setStatus({ state: "error", message: "Something went wrong. Please check your details and try again." });
@@ -191,7 +192,7 @@ export function EnquiryForm({ defaultCategory = "admissions", plain = false }: {
   }
 
   return (
-    <form onSubmit={onSubmit} noValidate className="application-form relative flex flex-col gap-10">
+    <form key={formKey} onSubmit={onSubmit} noValidate className="application-form relative flex flex-col gap-10">
       <Honeypot />
       <EnquirySection plain={plain} title="Your Enquiry" subtitle="Tell us how we can help">
         <Field id="category" label="Enquiry type" required>
@@ -417,6 +418,7 @@ export function ApplicationForm() {
   const send = useServerFn(submitApplication);
   const [status, setStatus] = useState<Status>({ state: "idle" });
   const [errors, setErrors] = useState<AppErrs>({});
+  const [formKey, setFormKey] = useState(0);
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -439,7 +441,7 @@ export function ApplicationForm() {
       if (res.ok) {
         setStatus({ state: "done" });
         setErrors({});
-        form.reset();
+        setFormKey((k) => k + 1);
       } else setStatus({ state: "error", message: res.error });
     } catch {
       setStatus({ state: "error", message: "Something went wrong. Please check your details and try again." });
@@ -466,7 +468,7 @@ export function ApplicationForm() {
   );
 
   return (
-    <form onSubmit={onSubmit} noValidate className="application-form relative flex flex-col gap-14">
+    <form key={formKey} onSubmit={onSubmit} noValidate className="application-form relative flex flex-col gap-14">
       <Honeypot />
       <ApplicationSection title="Parent / Guardian Details" subtitle="Your contact information" paired>
         {input("parentFirstName", "First Name", { required: true, auto: "given-name" })}
