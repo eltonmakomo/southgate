@@ -29,6 +29,68 @@ function Field({ id, label, required, error, children }: { id: string; label: st
   );
 }
 
+type SelectOption = { value: string; label: string };
+
+function NiceSelect({
+  id,
+  name,
+  placeholder,
+  options,
+  required = false,
+  invalid = false,
+  describedBy,
+  defaultValue,
+}: {
+  id: string;
+  name: string;
+  placeholder: string;
+  options: SelectOption[];
+  required?: boolean;
+  invalid?: boolean;
+  describedBy?: string | undefined;
+  defaultValue?: string | undefined;
+}) {
+  return (
+    <SelectPrimitive.Root name={name} required={required} defaultValue={defaultValue}>
+      <SelectPrimitive.Trigger
+        id={id}
+        aria-invalid={invalid || undefined}
+        aria-describedby={describedBy}
+        className="nice-select flex w-full cursor-pointer items-center justify-between gap-3 border border-input text-left text-foreground outline-none transition-colors data-[placeholder]:text-muted-foreground [&>span:first-child]:truncate"
+      >
+        <SelectPrimitive.Value placeholder={placeholder} />
+        <SelectPrimitive.Icon asChild>
+          <ChevronDown className="h-5 w-5 shrink-0 text-muted-foreground" aria-hidden="true" />
+        </SelectPrimitive.Icon>
+      </SelectPrimitive.Trigger>
+      <SelectPrimitive.Portal>
+        <SelectPrimitive.Content
+          position="popper"
+          sideOffset={6}
+          className="z-[70] max-h-72 w-[var(--radix-select-trigger-width)] overflow-hidden rounded-lg border border-border bg-card shadow-card"
+        >
+          <SelectPrimitive.Viewport className="p-1.5">
+            {options.map((o) => (
+              <SelectPrimitive.Item
+                key={o.value}
+                value={o.value}
+                className="relative flex cursor-pointer select-none items-center rounded-md py-2.5 pl-10 pr-3 text-sm text-foreground outline-none transition-colors data-[disabled]:pointer-events-none data-[highlighted]:bg-mint data-[highlighted]:text-olive-deep data-[state=checked]:font-semibold data-[disabled]:opacity-50"
+              >
+                <span className="absolute left-3 flex h-4 w-4 items-center justify-center">
+                  <SelectPrimitive.ItemIndicator>
+                    <Check className="h-4 w-4 text-sec" aria-hidden="true" />
+                  </SelectPrimitive.ItemIndicator>
+                </span>
+                <SelectPrimitive.ItemText>{o.label}</SelectPrimitive.ItemText>
+              </SelectPrimitive.Item>
+            ))}
+          </SelectPrimitive.Viewport>
+        </SelectPrimitive.Content>
+      </SelectPrimitive.Portal>
+    </SelectPrimitive.Root>
+  );
+}
+
 function Honeypot() {
   return (
     <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">

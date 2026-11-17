@@ -182,6 +182,7 @@
 .application-form textarea { min-height: 270px; resize: vertical; }
 .application-form input:focus-visible,
 .application-form select:focus-visible,
+.application-form .nice-select:focus-visible,
 .application-form textarea:focus-visible { border-color: var(--sec); }
 
 @utility text-hero {
