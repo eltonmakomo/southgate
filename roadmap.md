@@ -60,3 +60,5 @@
 - [x] Replace the homepage Welcome section paragraphs with the enquiries / ZIMSEC-Cambridge / entry-points text (old two paragraphs removed); verified on desktop and phone.
 
 - [x] Vision statement (character / Christian faith / academic ambition) placed on Mission & Values in place of the old mission sentence; verified live on desktop and phone.
+
+- [x] Restored the two removed News & Events articles (January 2027 opening, A Vision for Southgate) so News shows five cards again; verified live.
