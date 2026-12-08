@@ -544,12 +544,12 @@ export const sections: Section[] = [
       {
         slug: "fees-and-payment-plans",
         title: "Fees & Payments",
-        summary: "Separate day and boarding fees, with flexible payment plans.",
+        summary: "Separate day and boarding fees, with a detailed schedule shared directly with families.",
         image: feesFamilyImg,
         imageAlt: "Parent and student in uniform reviewing school fee paperwork together at a table",
         blocks: [
-          p("Southgate Senior School offers separate fee structures for day and boarding students, with flexible payment plan options available. A detailed fee schedule is provided directly to families upon enquiry."),
-          p("Fees are structured to reflect the premium nature of our facilities, teaching and boarding provision, while flexible termly and annual payment options help families plan with confidence. A comprehensive breakdown, covering tuition, boarding, meals, examination entry and cocurricular activities, is shared directly with every applying family."),
+          p("Southgate Senior School offers separate fee structures for day and boarding students. A detailed fee schedule is provided directly to families upon enquiry."),
+          p("Fees are structured to reflect the premium nature of our facilities, teaching and boarding provision. A comprehensive breakdown, covering tuition, boarding, meals, uniforms, examination entry and cocurricular activities, is shared directly with every applying family."),
           { type: "form", form: "enquiry", category: "admissions", presentation: "plain-enquiry" },
         ],
       },
