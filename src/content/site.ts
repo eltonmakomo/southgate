@@ -648,7 +648,7 @@ export const sections: Section[] = [
         image: sportImg,
         imageAlt: "Illustrative football and netball on school fields",
         blocks: [
-          p("Our sports facilities support a broad range of disciplines, encouraging every student, regardless of ability, to participate, compete and develop discipline, teamwork and resilience:"),
+          p("Our sports facilities will support a broad range of disciplines, encouraging every student, regardless of ability, to participate, compete and develop discipline, teamwork and resilience:"),
           list(["Football", "Rugby", "Netball", "Athletics", "Swimming", "Cricket", "Tennis", "Hockey"]),
           p("Interhouse and interschool fixtures give students the opportunity to compete, build team spirit and represent Southgate with pride. Senior students are encouraged to take on captaincy and coaching support roles, developing leadership alongside their sporting skills."),
         ],
