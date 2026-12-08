@@ -56,3 +56,5 @@
 - [x] Remove the "Southgate Senior School Opens in January 2027" and "A Vision for Southgate: Character Matters" News & Events articles; verified the News list, remaining articles and 404s on the old URLs.
 
 - [x] Add the three enquiries / ZIMSEC-Cambridge / entry-points paragraphs to the homepage Welcome section; verified on desktop and phone.
+
+- [x] Replace the homepage Welcome section paragraphs with the enquiries / ZIMSEC-Cambridge / entry-points text (old two paragraphs removed); verified on desktop and phone.

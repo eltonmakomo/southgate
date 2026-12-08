@@ -87,11 +87,6 @@ function Home() {
                 <p key={t.slice(0, 24)}>{t}</p>
               ))}
             </div>
-            <div className="mt-10 flex flex-col gap-5 border-t border-olive/20 pt-8 text-lg leading-relaxed text-foreground/85">
-              {school.admissionsBrief.map((t) => (
-                <p key={t.slice(0, 24)}>{t}</p>
-              ))}
-            </div>
           </div>
         </div>
       </section>

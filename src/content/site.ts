@@ -89,11 +89,6 @@ export const school = {
   subhead:
     "A private senior school in Zimbabwe, proudly affiliated with the Zion Christian Church — admissions open for January 2027.",
   intro: [
-    "Southgate Senior School is being built to give young people an exceptional secondary education: academically, spiritually and personally. Guided by the values of the Zion Christian Church and delivered by an experienced, diverse teaching team, our dual curriculum programme prepares students for success wherever their futures take them, regionally or abroad. We are currently welcoming enquiries and applications ahead of our January 2027 opening.",
-    "The senior school years shape the adults our children become. At Southgate, our purpose is simple: to raise young people of academic distinction, strong character and genuine compassion, equipped to thrive at university, at work and in their communities, in Harare, the wider region, or further afield. From our very first intake, we are committed to small class sizes, close pastoral attention, and a campus built for discovery both inside and outside the classroom.",
-  ],
-  /** Admissions and enquiry summary shown in the homepage Welcome section. */
-  admissionsBrief: [
     "Southgate Senior School is welcoming enquiries and applications ahead of its January 2027 opening. Our first intake marks the beginning of a new secondary-school community rooted in Christian values.",
     "Our senior school programme brings together ZIMSEC and Cambridge pathways, close academic attention and opportunities to grow through sport, the arts, agriculture and student leadership. Families can enquire about day-school and premium weekly boarding arrangements.",
     "Our main entry points are Form 1 and Form 5, with applications for other forms considered subject to availability. An academic assessment, family interview and review of previous school reports help us understand each applicant’s strengths and readiness.",
