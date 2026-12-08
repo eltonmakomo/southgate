@@ -102,7 +102,7 @@ export const school = {
     },
     {
       title: "Faith & Character",
-      text: "Rooted in the values of the Zion Christian Church, we nurture young people who are grounded, disciplined and guided by strong moral character. Daily devotions, chapel services and a values based approach to school life shape not just what our students know, but who they become.",
+      text: "Rooted in the values of the Zion Christian Church, we nurture young people who are grounded, disciplined and guided by strong moral character. Learners of different faiths and religions are welcome. Chapel services and a values based approach to school life shape not just what our students know, but who they become.",
       image: choirImg,
       section: "about",
       page: "our-zcc-foundation",
@@ -248,7 +248,7 @@ export const sections: Section[] = [
             items: [
               { title: "Excellence", text: "In the classroom, on the field and in character. We hold every student, teacher and leader to the highest standard, believing excellence is a habit built through consistent effort and encouragement." },
               { title: "Integrity", text: "Honesty and accountability in all we do. We teach our students to do what is right, especially when no one is watching." },
-              { title: "Faith", text: "A life shaped by the values of the Zion Christian Church, providing a moral compass that guides decision making and character." },
+              { title: "Faith & Character", text: "Rooted in the values of the Zion Christian Church, we nurture young people who are grounded, disciplined and guided by strong moral character. Learners of different faiths and religions are welcome. Chapel services and a values based approach to school life shape not just what our students know, but who they become." },
               { title: "Community", text: "Belonging, respect and care for one another, built through shared traditions, teamwork and mutual support." },
               { title: "Stewardship", text: "Responsibility toward people, land and resources, reflected daily in our agricultural programme and our approach to sustainability." },
             ],

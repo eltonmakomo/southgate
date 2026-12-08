@@ -49,3 +49,4 @@
 - [x] Fees & Payments copy revised to the client's wording (no flexible-payment-plan claims); summary line matched; verified on the page and the Admissions overview.
 - [x] International & Boarding Families copy revised to the client's wording (across the country, the region and abroad; Harare proximity line added); summary line matched; verified on the page and the Admissions overview.
 - [x] Boarding page opening paragraph revised to the client's wording (warm home away from home, four per room, structured study time, weekend option); verified live.
+- [x] Mission & Values "Faith" value retitled "Faith & Character" with the client's wording (learners of other faiths welcome); homepage card aligned to the same text; verified on both.
