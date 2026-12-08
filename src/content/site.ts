@@ -579,12 +579,12 @@ export const sections: Section[] = [
       {
         slug: "international-and-boarding-families",
         title: "International & Boarding Families",
-        summary: "Dedicated support for families from across the region and abroad.",
+        summary: "Dedicated support for families from across the country, the region and abroad.",
         image: boardingImg,
         imageAlt: "Illustrative boarding house common room",
         blocks: [
-          p("We welcome families located from across the region and abroad. Our admissions team provides dedicated support for international applications, and our premium boarding facilities, with a maximum of four students per room, offer a comfortable, closely supervised home for students during the school week."),
-          p("We understand that relocating a young person to a new school and country is a significant decision. Our team offers guidance on documentation, orientation support ahead of the first term, and a dedicated point of contact throughout the admissions journey: ensuring boarding and international families feel confident and welcomed from their very first enquiry."),
+          p("We welcome families located from across the country, the region and abroad. Our admissions team provides dedicated support for international applications, and our premium boarding facilities, with a maximum of four students per room, offer a comfortable, closely supervised home for students during the school week."),
+          p("We understand that relocating a young person to a new school and country is a significant decision. Our team offers guidance on documentation, orientation support ahead of the first term, and a dedicated point of contact throughout the admissions journey: ensuring boarding and international families feel confident and welcomed from their very first enquiry. Our proximity to the Harare metropolis makes it convenient for parents to make weekly boarding arrangements for learners."),
           { type: "form", form: "enquiry", category: "boarding" },
         ],
       },
