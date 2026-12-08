@@ -54,3 +54,5 @@
 - [x] Vision and January-2027 news articles revised to the client's wording ("academic results", "Rooted in the Christian faith", "Our pastoral support initiatives", "rooted in Christian values"); the other paragraphs already matched and were left as is; verified live on both pages.
 
 - [x] Remove the "Southgate Senior School Opens in January 2027" and "A Vision for Southgate: Character Matters" News & Events articles; verified the News list, remaining articles and 404s on the old URLs.
+
+- [x] Add the three enquiries / ZIMSEC-Cambridge / entry-points paragraphs to the homepage Welcome section; verified on desktop and phone.
