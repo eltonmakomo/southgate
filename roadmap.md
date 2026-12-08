@@ -58,3 +58,5 @@
 - [x] Add the three enquiries / ZIMSEC-Cambridge / entry-points paragraphs to the homepage Welcome section; verified on desktop and phone.
 
 - [x] Replace the homepage Welcome section paragraphs with the enquiries / ZIMSEC-Cambridge / entry-points text (old two paragraphs removed); verified on desktop and phone.
+
+- [x] Vision statement (character / Christian faith / academic ambition) placed on Mission & Values in place of the old mission sentence; verified live on desktop and phone.

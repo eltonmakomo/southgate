@@ -218,7 +218,10 @@ export const sections: Section[] = [
         image: leadershipImg,
         imageAlt: "Illustrative students in discussion around a library table",
         blocks: [
-          p("Our mission is to nurture confident, capable and grounded young people who excel academically and carry strong values into university, careers and adult life. Everything we do is guided by:"),
+          p("The vision behind Southgate is simple: a young person’s character matters as much as their academic results. Our senior school is being built to prepare students academically, spiritually and personally for Zimbabwe, the wider region and the world."),
+          p("Rooted in the Christian faith, our ethos centres on discipline, humility, integrity and service. Our pastoral support initiatives connect these values to the everyday choices students make."),
+          p("Academic ambition and care belong together. Small teaching groups, close guidance and a broad co-curricular programme are intended to help students leave Southgate not only with qualifications, but with resilience, compassion and the confidence to contribute to their communities."),
+          p("Everything we do is guided by:"),
           {
             type: "values",
             items: [
