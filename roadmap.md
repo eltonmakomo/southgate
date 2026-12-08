@@ -52,3 +52,5 @@
 - [x] Mission & Values "Faith" value retitled "Faith & Character" with the client's wording (learners of other faiths welcome); homepage card aligned to the same text; verified on both.
 - [x] Sport page opening put in the future tense ("will support") per the client's wording; the eight sporting codes and closing paragraph already matched and were left as is; verified live.
 - [x] Vision and January-2027 news articles revised to the client's wording ("academic results", "Rooted in the Christian faith", "Our pastoral support initiatives", "rooted in Christian values"); the other paragraphs already matched and were left as is; verified live on both pages.
+
+- [x] Remove the "Southgate Senior School Opens in January 2027" and "A Vision for Southgate: Character Matters" News & Events articles; verified the News list, remaining articles and 404s on the old URLs.
