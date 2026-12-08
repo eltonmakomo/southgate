@@ -635,7 +635,7 @@ export const sections: Section[] = [
         image: boardingImg,
         imageAlt: "Illustrative boarders relaxing in a common room",
         blocks: [
-          p("Southgate Senior School offers premium weekly boarding, giving students a comfortable, closely supervised home during the school week while returning to their families on weekends. Rooms accommodate a maximum of four students, striking a balance between companionship and comfort. Our boarding houses are staffed by dedicated house parents who provide structure, care and a genuine sense of home."),
+          p("Our weekly boarding houses offer a warm, closely supervised home away from home, with a maximum of four students per room and structured study time. Students have the option to return to their families every weekend, giving them the best of both worlds: a focused, supportive week and quality time at home."),
           p("A typical boarding week includes structured prep and study time, supervised meals, sport and cocurricular activities, and dedicated wind down time in the evenings. For senior students, the routine builds independence and good study habits alongside accountability, with additional supervised study support in examination years. Weekends are reserved for family time, allowing students to enjoy the benefits of boarding during the week while remaining closely connected to home."),
           p("Our house parents are carefully selected for their warmth, experience and commitment to student wellbeing, providing round the clock support and a genuine sense of home away from home."),
           { type: "form", form: "enquiry", category: "boarding" },
