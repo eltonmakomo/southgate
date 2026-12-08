@@ -35,6 +35,7 @@ export type Database = {
           phone: string
           relationship: string
         }
+        ComputedFields: never
         Insert: {
           admission_term: string
           admission_year: string
@@ -89,6 +90,7 @@ export type Database = {
           phone: string | null
           position: string
         }
+        ComputedFields: never
         Insert: {
           consent?: boolean
           created_at?: string
@@ -126,6 +128,7 @@ export type Database = {
           phone: string | null
           student_name: string | null
         }
+        ComputedFields: never
         Insert: {
           category: string
           consent?: boolean
@@ -159,6 +162,7 @@ export type Database = {
           full_name: string | null
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -180,6 +184,7 @@ export type Database = {
           id: number
           kind: string
         }
+        ComputedFields: never
         Insert: {
           client_key: string
           created_at?: string
