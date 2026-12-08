@@ -51,3 +51,4 @@
 - [x] Boarding page opening paragraph revised to the client's wording (warm home away from home, four per room, structured study time, weekend option); verified live.
 - [x] Mission & Values "Faith" value retitled "Faith & Character" with the client's wording (learners of other faiths welcome); homepage card aligned to the same text; verified on both.
 - [x] Sport page opening put in the future tense ("will support") per the client's wording; the eight sporting codes and closing paragraph already matched and were left as is; verified live.
+- [x] Vision and January-2027 news articles revised to the client's wording ("academic results", "Rooted in the Christian faith", "Our pastoral support initiatives", "rooted in Christian values"); the other paragraphs already matched and were left as is; verified live on both pages.

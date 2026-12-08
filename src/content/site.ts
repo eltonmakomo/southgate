@@ -155,7 +155,7 @@ export const schoolNews: Page[] = [
     image: admissionsImg,
     imageAlt: "Illustrative family discussing secondary-school admissions",
     blocks: [
-      p("Southgate Senior School is welcoming enquiries and applications ahead of its January 2027 opening. Our first intake marks the beginning of a new secondary-school community rooted in the values of the Zion Christian Church."),
+      p("Southgate Senior School is welcoming enquiries and applications ahead of its January 2027 opening. Our first intake marks the beginning of a new secondary-school community rooted in Christian values."),
       p("Our senior school programme brings together ZIMSEC and Cambridge pathways, close academic attention and opportunities to grow through sport, the arts, agriculture and student leadership. Families can enquire about day-school and premium weekly boarding arrangements."),
       p("Our main entry points are Form 1 and Form 5, with applications for other forms considered subject to availability. An academic assessment, family interview and review of previous school reports help us understand each applicant’s strengths and readiness."),
       { type: "form", form: "enquiry", category: "admissions" },
@@ -181,8 +181,8 @@ export const schoolNews: Page[] = [
     image: choirImg,
     imageAlt: "Illustrative school choir gathered in a bright hall",
     blocks: [
-      p("The vision behind Southgate is simple: a young person’s character matters as much as their results. Our senior school is being built to prepare students academically, spiritually and personally for Zimbabwe, the wider region and the world."),
-      p("Rooted in the Zion Christian Church, our ethos centres on discipline, humility, integrity and service. Daily devotions, chapel services and pastoral support connect these values to the everyday choices students make."),
+      p("The vision behind Southgate is simple: a young person’s character matters as much as their academic results. Our senior school is being built to prepare students academically, spiritually and personally for Zimbabwe, the wider region and the world."),
+      p("Rooted in the Christian faith, our ethos centres on discipline, humility, integrity and service. Our pastoral support initiatives connect these values to the everyday choices students make."),
       p("Academic ambition and care belong together. Small teaching groups, close guidance and a broad co-curricular programme are intended to help students leave Southgate not only with qualifications, but with resilience, compassion and the confidence to contribute to their communities."),
     ],
   },
