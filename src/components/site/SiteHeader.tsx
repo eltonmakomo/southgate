@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { ChevronDown, Menu, X, ArrowRight } from "lucide-react";
-import emblemAsset from "@/assets/southgate-senior-logo-transparent.png.asset.json";
+import emblemAsset from "@/assets/southgate-logo.png.asset.json";
 const emblem = emblemAsset.url;
 import { sections } from "@/content/site";
 import { cn } from "@/lib/utils";
@@ -70,7 +70,7 @@ export function SiteHeader() {
           aria-label="Southgate Senior School home"
           tabIndex={past ? -1 : undefined}
         >
-          <img src={emblem} alt="Southgate Senior School emblem" width={1681} height={936} className="h-14 w-auto shrink-0 object-contain sm:h-16" />
+          <img src={emblem} alt="Southgate Senior School emblem" width={1920} height={1142} className="h-14 w-auto shrink-0 object-contain sm:h-16" />
         </Link>
 
         <nav aria-label="Main" className={cn("relative hidden", !past && "xl:block")}>

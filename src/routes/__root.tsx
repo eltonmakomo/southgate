@@ -93,7 +93,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;500;600;700&display=swap",
       },
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.png?v=20261222", type: "image/png" },
+      { rel: "icon", href: "/favicon.png?v=20261222-0902", type: "image/png" },
     ],
   }),
   shellComponent: RootShell,

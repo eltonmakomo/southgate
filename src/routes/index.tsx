@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowDown } from "lucide-react";
 import heroVideo from "@/assets/school-nature-walk.mp4.asset.json";
 import naturePoster from "@/assets/school-nature-opening.jpg";
-import emblemAsset from "@/assets/southgate-senior-logo-transparent.png.asset.json";
+import emblemAsset from "@/assets/southgate-logo.png.asset.json";
 const emblem = emblemAsset.url;
 import { images, newsIntro, school, sections } from "@/content/site";
 import { HeroVideo } from "@/components/site/HeroVideo";
@@ -77,7 +77,7 @@ function Home() {
         <Star className="absolute -left-20 top-16 h-72 w-72 text-olive opacity-[0.07]" />
         <div className="relative mx-auto grid max-w-7xl gap-12 px-5 py-20 lg:grid-cols-[1fr_1.3fr] lg:items-center lg:py-28">
           <div className="flex flex-col items-start gap-6">
-            <img src={emblem} alt="Southgate Senior School emblem: open gates, a star and an open book" width={1681} height={936} loading="lazy" className="w-full max-w-md" />
+            <img src={emblem} alt="Southgate Senior School emblem: open gates, a star and an open book" width={1920} height={1142} loading="lazy" className="w-full max-w-md" />
           </div>
           <div>
             <p className="eyebrow mb-4 text-rose">Welcome to Southgate</p>

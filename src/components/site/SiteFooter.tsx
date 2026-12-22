@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import emblemAsset from "@/assets/southgate-senior-logo-transparent.png.asset.json";
+import emblemAsset from "@/assets/southgate-logo.png.asset.json";
 const emblem = emblemAsset.url;
 import { school, sections } from "@/content/site";
 import { NewsletterForm } from "./Forms";
@@ -10,7 +10,7 @@ export function SiteFooter() {
       <div className="relative mx-auto grid max-w-7xl gap-12 px-5 py-16 lg:grid-cols-[1.1fr_2fr]">
         <div className="flex flex-col gap-6">
           <div className="w-fit rounded-lg bg-paper p-4">
-            <img src={emblem} alt="Southgate Senior School emblem" width={1681} height={936} loading="lazy" className="h-24 w-auto" />
+            <img src={emblem} alt="Southgate Senior School emblem" width={1920} height={1142} loading="lazy" className="h-24 w-auto" />
           </div>
           <p className="max-w-sm text-sm leading-relaxed opacity-85">
             {school.footerSummary}
