@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { ChevronDown, Menu, X, ArrowRight } from "lucide-react";
-import emblemAsset from "@/assets/southgate-senior-emblem.png.asset.json";
+import emblemAsset from "@/assets/southgate-senior-logo-transparent.png.asset.json";
 const emblem = emblemAsset.url;
 import { sections } from "@/content/site";
 import { cn } from "@/lib/utils";

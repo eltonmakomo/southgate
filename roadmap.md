@@ -62,3 +62,5 @@
 - [x] Vision statement (character / Christian faith / academic ambition) placed on Mission & Values in place of the old mission sentence; verified live on desktop and phone.
 
 - [x] Restored the two removed News & Events articles (January 2027 opening, A Vision for Southgate) so News shows five cards again; verified live.
+
+- [x] Replace the site logo with the new supplied crest, remove its background and update the browser icon; verified header, homepage, footer and inner pages on desktop and phone.

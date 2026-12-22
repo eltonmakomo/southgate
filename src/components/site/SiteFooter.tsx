@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import emblemAsset from "@/assets/southgate-senior-emblem.png.asset.json";
+import emblemAsset from "@/assets/southgate-senior-logo-transparent.png.asset.json";
 const emblem = emblemAsset.url;
 import { school, sections } from "@/content/site";
 import { NewsletterForm } from "./Forms";

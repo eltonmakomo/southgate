@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowDown } from "lucide-react";
 import heroVideo from "@/assets/school-nature-walk.mp4.asset.json";
 import naturePoster from "@/assets/school-nature-opening.jpg";
-import emblemAsset from "@/assets/southgate-senior-emblem.png.asset.json";
+import emblemAsset from "@/assets/southgate-senior-logo-transparent.png.asset.json";
 const emblem = emblemAsset.url;
 import { images, newsIntro, school, sections } from "@/content/site";
 import { HeroVideo } from "@/components/site/HeroVideo";

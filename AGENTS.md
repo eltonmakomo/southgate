@@ -12,6 +12,7 @@
 ## Project rules
 - Glass utilities use shared blur tokens and only the standard backdrop-filter declaration so production CSS preserves the effect.
 - Header glass sits on a separate background layer, not a dropdown ancestor, so dropdown backdrop blur can sample the page behind it; header and footer use the same complete emblem asset.
+- Header, footer and homepage share the same transparent logo asset; derive the favicon from that asset and version its link on replacement to avoid stale browser icons.
 - All school copy lives in `src/content/site.ts`; pages render it through `$section.index.tsx` / `$section.$page.tsx` templates — add content there, not in routes.
 - News articles are defined once as `schoolNews` in the content module and reused by the shared NewsFeed and section page templates so headlines, links and article content stay consistent.
 - The Governance & Leadership infographic is the client-supplied "Together for a Brighter Future" artwork (`src/assets/together-for-a-brighter-future.png.asset.json`), shown exactly as supplied inside a white card; do not redraw it as SVG or alter its wording.
