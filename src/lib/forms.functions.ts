@@ -1,6 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import { getRequestHeader } from "@tanstack/react-start/server";
 import { z } from "zod";
+import { applicationChoicesSchema } from "./application-choices";
 
 const LIMITS = {
   enquiry: { max: 5, windowMinutes: 60 },
@@ -182,12 +183,11 @@ const applicationSchema = z.object({
   formApplying: z.enum(["Form 1", "Form 2", "Form 3", "Form 4", "Form 5", "Form 6", "Other"]),
   admissionYear: z.enum(["2027", "2028", "2029"]),
   admissionTerm: z.enum(["Term 1", "Term 2", "Term 3"]),
-  boardingOption: z.enum(["", "Boarding", "Day scholar", "Not sure yet"]).default(""),
   heardFrom: z.enum(["", "Google", "Social Media", "Friend or Family", "School Event", "Referral", "Other"]).default(""),
   message: text(2000).optional().default(""),
   consent: z.literal(true, { errorMap: () => ({ message: "Consent is required" }) }),
   website: z.string().max(0).optional().default(""),
-});
+}).merge(applicationChoicesSchema);
 
 export const submitApplication = createServerFn({ method: "POST" })
   .inputValidator((data: unknown) => applicationSchema.parse(data))
@@ -204,12 +204,13 @@ export const submitApplication = createServerFn({ method: "POST" })
       relationship: data.relationship,
       child_first_name: data.childFirstName,
       child_last_name: data.childLastName,
+      gender: data.gender,
       date_of_birth: data.dateOfBirth,
       current_school: data.currentSchool || null,
       form_applying: data.formApplying,
       admission_year: data.admissionYear,
       admission_term: data.admissionTerm,
-      boarding_option: data.boardingOption || null,
+      boarding_option: data.boardingOption,
       heard_from: data.heardFrom || null,
       message: data.message || null,
       consent: true,

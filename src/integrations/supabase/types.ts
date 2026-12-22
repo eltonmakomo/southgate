@@ -27,6 +27,7 @@ export type Database = {
           date_of_birth: string
           email: string
           form_applying: string
+          gender: string | null
           heard_from: string | null
           id: string
           message: string | null
@@ -48,6 +49,7 @@ export type Database = {
           date_of_birth: string
           email: string
           form_applying: string
+          gender?: string | null
           heard_from?: string | null
           id?: string
           message?: string | null
@@ -68,6 +70,7 @@ export type Database = {
           date_of_birth?: string
           email?: string
           form_applying?: string
+          gender?: string | null
           heard_from?: string | null
           id?: string
           message?: string | null

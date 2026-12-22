@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { submitApplication, submitCareers, submitEnquiry, submitNewsletter } from "@/lib/forms.functions";
 import type { EnquiryCategory } from "@/content/site";
 import { cn } from "@/lib/utils";
+import { applicationChoicesSchema, boardingChoices, genderChoices } from "@/lib/application-choices";
 
 type Status = { state: "idle" | "sending" | "done" } | { state: "error"; message: string };
 
@@ -427,6 +428,10 @@ export function ApplicationForm() {
     const v = (k: string) => String(fd.get(k) ?? "").trim();
     const errs: AppErrs = {};
     for (const [k, m] of REQUIRED_APP) if (!v(k)) errs[k] = m;
+    const choices = applicationChoicesSchema.safeParse({ gender: v("gender"), boardingOption: v("boardingOption") });
+    if (!choices.success) {
+      for (const issue of choices.error.issues) errs[String(issue.path[0])] = issue.message;
+    }
     if (!EMAIL_RE.test(v("email"))) errs["email"] = "Please enter a valid email address";
     if (v("phone").length < 5) errs["phone"] = "Please enter a phone number";
     if (!fd.get("consent")) errs["consent"] = "Please confirm the information is accurate";
@@ -434,7 +439,7 @@ export function ApplicationForm() {
     if (Object.keys(errs).length) return;
     setStatus({ state: "sending" });
     try {
-      const keys = ["parentFirstName","parentLastName","email","phone","relationship","childFirstName","childLastName","dateOfBirth","currentSchool","formApplying","admissionYear","admissionTerm","boardingOption","heardFrom","message","website"];
+      const keys = ["parentFirstName","parentLastName","email","phone","relationship","childFirstName","childLastName","gender","dateOfBirth","currentSchool","formApplying","admissionYear","admissionTerm","boardingOption","heardFrom","message","website"];
       const data: Record<string, unknown> = { consent: true };
       for (const k of keys) data[k] = v(k);
       const res = await send({ data: data as never });
@@ -482,12 +487,14 @@ export function ApplicationForm() {
         {input("childLastName", "Child's Last Name", { required: true })}
         {input("dateOfBirth", "Date of Birth", { required: true, type: "date" })}
         {input("currentSchool", "Current School")}
+        <div className="sm:col-span-2">{select("gender", "Gender", "Select gender", [...genderChoices], true)}</div>
       </ApplicationSection>
       <ApplicationSection title="Admission Details" subtitle="Tell us what you're looking for">
         {select("formApplying", "Form Applying For", "Select form", [...FORMS, "Other"], true)}
         {select("admissionYear", "Preferred Admission Year", "Select admission year", ["2027", "2028", "2029"], true)}
         {select("admissionTerm", "Preferred Admission Term", "Select admission term", ["Term 1", "Term 2", "Term 3"], true)}
         {select("heardFrom", "How did you hear about Southgate?", "Select an option", ["Google", "Social Media", "Friend or Family", "School Event", "Referral", "Other"])}
+        {select("boardingOption", "Day or Boarding", "Select Day Scholar or Boarding", [...boardingChoices], true)}
       </ApplicationSection>
       <ApplicationSection title="Additional Information" subtitle="Anything else you'd like us to know?">
         <Field id="ap-message" label="Message">

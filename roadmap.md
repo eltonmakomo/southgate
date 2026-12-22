@@ -64,3 +64,5 @@
 - [x] Restored the two removed News & Events articles (January 2027 opening, A Vision for Southgate) so News shows five cards again; verified live.
 
 - [x] Replace the site logo with the new supplied crest, remove its background and update the browser icon; verified header, homepage, footer and inner pages on desktop and phone.
+
+- [x] Add required Gender (Male/Female) and Day or Boarding (Day Scholar/Boarding) dropdowns to the application form; verified desktop/phone, validation tests and saved choices; removed temporary test application.

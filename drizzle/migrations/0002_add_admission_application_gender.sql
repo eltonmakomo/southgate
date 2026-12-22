@@ -1,0 +1,2 @@
+ALTER TABLE public.admission_applications ADD COLUMN gender text;
+COMMENT ON COLUMN public.admission_applications.gender IS 'Gender selected on the application form: Male or Female. Nullable for applications submitted before this field was introduced.';
