@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, ChevronRight, Info } from "lucide-react";
+import { ArrowRight, ChevronRight } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { schoolNews, type Block, type Section } from "@/content/site";
 import { PhotoCard } from "./PhotoCard";
@@ -199,13 +199,6 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
                 </blockquote>
                 <figcaption className="eyebrow mt-8 text-sec-accent">— {b.cite}</figcaption>
               </figure>
-            );
-          case "pending":
-            return (
-              <p key={i} className="flex items-start gap-3 rounded-md border border-dashed border-sec/50 bg-card p-4 text-sm text-muted-foreground">
-                <Info className="mt-0.5 h-4 w-4 shrink-0 text-sec" aria-hidden="true" />
-                <span><strong className="text-foreground">To be confirmed: </strong>{b.text}</span>
-              </p>
             );
           case "calendar":
             return <SchoolCalendar key={i} />;

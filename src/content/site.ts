@@ -51,7 +51,6 @@ export type Block =
   | { type: "values"; items: { title: string; text: string }[] }
   | { type: "faq"; items: { q: string; a: string }[] }
   | { type: "quote"; text: string[]; cite: string }
-  | { type: "pending"; text: string }
   | { type: "news" }
   | { type: "calendar" }
   | { type: "governance"; groups: string[]; authorityNote: string; description: string }
@@ -196,7 +195,6 @@ export const schoolNews: Page[] = [
     blocks: [
       p("A strong school needs leadership that brings academic ambition and pastoral responsibility together. Southgate Senior School’s governance combines Zion Christian Church leadership, experienced educators and community representatives."),
       p("Our teaching approach is designed around the demands of secondary education: a confident transition into Form 1, careful preparation for O-Level and IGCSE, and specialist mentoring through Sixth Form. Teachers, tutors and house parents work together to support both learning and wellbeing."),
-      { type: "pending", text: "Named leadership profiles and the Head’s biography will be published once confirmed for Southgate Senior School." },
     ],
   },
   {
@@ -209,7 +207,6 @@ export const schoolNews: Page[] = [
       p("Southgate’s campus vision brings learning, faith and community onto the same ground. For our senior-school students, that means spaces suited to the changing needs of young people throughout their senior school education."),
       list(["Well-resourced classrooms, science laboratories and ICT facilities", "Library and supervised study spaces for independent learning", "Boarding houses, dining facilities and spaces to relax", "Sports fields and courts, alongside arts and music spaces", "Working agricultural land for hands-on learning and stewardship"]),
       p("Sustainability is part of the school’s values rather than a separate activity. Our agricultural programme connects classroom learning with responsibility for land, resources and the wider community."),
-      { type: "pending", text: "Verified construction milestones, campus photographs and visit arrangements will be shared when confirmed for the senior school." },
     ],
   },
 ];
@@ -285,7 +282,6 @@ export const sections: Section[] = [
             ],
             cite: "The Headmaster",
           },
-          { type: "pending", text: "The Headmaster’s biography will be added." },
         ],
       },
       {
@@ -410,7 +406,6 @@ export const sections: Section[] = [
             "Computer science and technology",
             "Creative and performing arts",
           ]),
-          { type: "pending", text: "The full list of subjects available at each level will be published ahead of our January 2027 opening." },
         ],
       },
       {
@@ -444,7 +439,6 @@ export const sections: Section[] = [
         blocks: [
           p("As a newly established school, Southgate Senior School is built around small class sizes, an experienced faculty and a rigorous dual curriculum standard, giving every student the individual attention needed to thrive academically from day one."),
           p("We measure success not only in examination outcomes, but in the confidence, curiosity and character our students carry forward. Regular assessment, detailed reporting to parents, and close teacher student relationships ensure that progress, academic and personal, is tracked and celebrated every step of the way."),
-          { type: "pending", text: "As a new school opening in January 2027, Southgate does not yet have examination results to publish." },
         ],
       },
       {
@@ -465,7 +459,6 @@ export const sections: Section[] = [
         image: academicsImg,
         imageAlt: "Teacher supporting Southgate students in a collaborative classroom",
         blocks: [
-          { type: "pending", text: "This is sample content for a proposed Special Learning Needs programme. Southgate’s provision, staffing, eligibility, facilities and any additional charges are to be confirmed; the approaches below are not yet confirmed services." },
           p("Every student brings a different combination of strengths, interests and ways of learning. Our proposed approach begins with understanding the young person, not defining them by a difficulty. The aim would be to help students participate in school life with dignity, develop confidence and make meaningful progress at a pace that recognises their individual needs."),
           { type: "h", text: "Different ways of learning. Shared possibilities." },
           p("The proposed programme would explore support for students who experience barriers in reading, writing, numeracy, attention, organisation, communication or processing information. Learning differences such as dyslexia, ADHD and autism would be considered through an individual conversation with the family, rather than a one-size-fits-all promise of placement or support."),
@@ -577,7 +570,6 @@ export const sections: Section[] = [
         blocks: [
           p("Southgate Senior School follows a three term academic year, with our first term commencing in January 2027. A full calendar of term dates and school holidays will be published closer to opening."),
           p("Each term combines focused academic study with key events, such as assessments, examination preparation, sporting fixtures, cultural performances and agricultural milestones like planting and harvest activities, giving families a clear rhythm to the school year."),
-          { type: "pending", text: "Exact term dates and holidays have not yet been published." },
         ],
       },
       {
@@ -778,7 +770,6 @@ export const sections: Section[] = [
           p("Events, parent meetings, sports fixtures, trips, term dates and other important dates in one place. Select a highlighted date to see what is happening."),
           { type: "calendar" },
           p("Families can expect a calendar built around key academic, sporting, cultural and agricultural milestones, including Open Days, Sports Day, Speech Day, examination periods and seasonal harvest events, giving the whole school community a shared rhythm throughout the year."),
-          { type: "pending", text: "Further term dates and events will be added as they are confirmed." },
         ],
       },
       {
@@ -790,7 +781,6 @@ export const sections: Section[] = [
         blocks: [
           p("A visual look at life at Southgate, campus, students and events, will be shared here as our school community grows."),
           p("From classroom moments to sporting fixtures, boarding house life and our agricultural programme in action, this gallery will offer families and prospective students a genuine window into life at Southgate."),
-          { type: "pending", text: "Authentic Southgate photography will appear here once the school opens. Images elsewhere on this site are illustrative." },
         ],
       },
       {
@@ -836,9 +826,7 @@ export const sections: Section[] = [
           p("We’d love to hear from you. Reach our admissions and school office team using the details below, or submit an enquiry through our contact form:"),
           list(["Admissions enquiries", "Boarding enquiries", "General school office", "Careers and staff enquiries"]),
           p("Our team aims to respond to all enquiries promptly, and welcomes families to reach out with any questions ahead of applying."),
-          p("Telephone: 0720 406 853"),
-          p("Telephone: 0791 633 005"),
-          { type: "pending", text: "The postal address is still to be provided. Please use the enquiry form or call us in the meantime." },
+          p("phone: 0720 406 853 / 0791 633 005"),
           { type: "form", form: "enquiry", category: "general" },
         ],
       },
@@ -851,7 +839,6 @@ export const sections: Section[] = [
         blocks: [
           p("Find directions and location details for the Southgate Senior School campus here."),
           p("Full address details, a campus map and directions by road will be provided here, along with guidance for families travelling from further afield."),
-          { type: "pending", text: "The campus address and map have not yet been provided." },
         ],
       },
       {
