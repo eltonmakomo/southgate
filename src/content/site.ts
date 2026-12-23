@@ -826,7 +826,7 @@ export const sections: Section[] = [
           p("We’d love to hear from you. Reach our admissions and school office team using the details below, or submit an enquiry through our contact form:"),
           list(["Admissions enquiries", "Boarding enquiries", "General school office", "Careers and staff enquiries"]),
           p("Our team aims to respond to all enquiries promptly, and welcomes families to reach out with any questions ahead of applying."),
-          p("phone: 0720 406 853 / 0791 633 005"),
+          p("Phone: 0720 406 853 / 0791 633 005"),
           { type: "form", form: "enquiry", category: "general" },
         ],
       },
@@ -862,6 +862,7 @@ export const sections: Section[] = [
         blocks: [
           p("Interested in joining the Southgate community? Submit your details below and our admissions team will be in touch."),
           p("Once submitted, a member of our admissions team will be in touch within two working days to answer your questions and guide you through next steps."),
+          p("Phone: 0720 406 853 / 0791 633 005"),
           { type: "form", form: "enquiry", category: "admissions" },
         ],
       },

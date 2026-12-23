@@ -69,4 +69,4 @@
 
 - [x] Updated every main entry-point statement to Forms 1, 2, 3 and 5; added the approved school phone numbers as separate contact entries on Contact Us and removed placeholder school email wording; verified homepage, admissions, news and contact pages on desktop and phone.
 
-- [x] Removed all dashed “To be confirmed” notices across 11 pages and combined the Contact Us numbers as `phone: 0720 406 853 / 0791 633 005`; verified desktop and phone.
+- [x] Removed all dashed “To be confirmed” notices across 11 pages and added `Phone: 0720 406 853 / 0791 633 005` to Contact Us and Enquiry Form; verified desktop and phone.
