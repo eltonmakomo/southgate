@@ -66,3 +66,5 @@
 - [x] Replace the site logo with the new supplied crest, remove its background and update the browser icon; verified header, homepage, footer and inner pages on desktop and phone.
 
 - [x] Add required Gender (Male/Female) and Day or Boarding (Day Scholar/Boarding) dropdowns to the application form; verified desktop/phone, validation tests and saved choices; removed temporary test application.
+
+- [x] Updated every main entry-point statement to Forms 1, 2, 3 and 5; added the approved school phone numbers to Contact Us and removed placeholder school email wording; verified homepage, admissions, news and contact pages on desktop and phone.

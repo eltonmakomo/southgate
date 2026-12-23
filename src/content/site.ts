@@ -91,7 +91,7 @@ export const school = {
   intro: [
     "Southgate Senior School is welcoming enquiries and applications ahead of its January 2027 opening. Our first intake marks the beginning of a new secondary-school community rooted in Christian values.",
     "Our senior school programme brings together ZIMSEC and Cambridge pathways, close academic attention and opportunities to grow through sport, the arts, agriculture and student leadership. Families can enquire about day-school and premium weekly boarding arrangements.",
-    "Our main entry points are Form 1 and Form 5, with applications for other forms considered subject to availability. An academic assessment, family interview and review of previous school reports help us understand each applicant’s strengths and readiness.",
+    "Our main entry points are Forms 1, 2, 3 and 5, with applications for other forms considered subject to availability. An academic assessment, family interview and review of previous school reports help us understand each applicant’s strengths and readiness.",
   ],
   pillars: [
     {
@@ -158,7 +158,7 @@ export const schoolNews: Page[] = [
     blocks: [
       p("Southgate Senior School is welcoming enquiries and applications ahead of its January 2027 opening. Our first intake marks the beginning of a new secondary-school community rooted in Christian values."),
       p("Our senior school programme brings together ZIMSEC and Cambridge pathways, close academic attention and opportunities to grow through sport, the arts, agriculture and student leadership. Families can enquire about day-school and premium weekly boarding arrangements."),
-      p("Our main entry points are Form 1 and Form 5, with applications for other forms considered subject to availability. An academic assessment, family interview and review of previous school reports help us understand each applicant’s strengths and readiness."),
+      p("Our main entry points are Forms 1, 2, 3 and 5, with applications for other forms considered subject to availability. An academic assessment, family interview and review of previous school reports help us understand each applicant’s strengths and readiness."),
       { type: "form", form: "enquiry", category: "admissions" },
     ],
   },
@@ -537,12 +537,12 @@ export const sections: Section[] = [
       {
         slug: "entry-requirements",
         title: "Entry Requirements",
-        summary: "Main entry points at Form 1 and Form 5, with other forms subject to availability.",
+        summary: "Main entry points at Forms 1, 2, 3 and 5, with other forms subject to availability.",
         image: academicsImg,
         imageAlt: "Illustrative students in class",
         blocks: [
           p("Applicants are assessed through academic evaluation and a family interview, alongside a review of previous school reports. We welcome enquiries from families located regionally or internationally."),
-          p("Our main points of entry are Form 1, for students completing primary school, and Form 5, for students progressing to A-Level study. Form 1 applicants are assessed on literacy, numeracy and general readiness for secondary education. Form 5 applicants are considered on the basis of their O-Level or IGCSE results and the subject requirements of their chosen A-Level combination. Applications for other forms are welcome, subject to availability, and are assessed for suitability for the relevant year group and curriculum pathway."),
+          p("Our main points of entry are Forms 1, 2, 3 and 5. Form 1 applicants are assessed on literacy, numeracy and general readiness for secondary education. Form 5 applicants are considered on the basis of their O-Level or IGCSE results and the subject requirements of their chosen A-Level combination. Applications for other forms are welcome, subject to availability, and are assessed for suitability for the relevant year group and curriculum pathway."),
         ],
       },
       {
@@ -836,7 +836,8 @@ export const sections: Section[] = [
           p("We’d love to hear from you. Reach our admissions and school office team using the details below, or submit an enquiry through our contact form:"),
           list(["Admissions enquiries", "Boarding enquiries", "General school office", "Careers and staff enquiries"]),
           p("Our team aims to respond to all enquiries promptly, and welcomes families to reach out with any questions ahead of applying."),
-          { type: "pending", text: "Telephone numbers, email addresses and the postal address are still to be provided. Please use the enquiry form in the meantime." },
+          p("Telephone: 0720 406 853; 0791 633 005."),
+          { type: "pending", text: "The postal address is still to be provided. Please use the enquiry form or call us in the meantime." },
           { type: "form", form: "enquiry", category: "general" },
         ],
       },
