@@ -524,6 +524,7 @@ export const sections: Section[] = [
             ],
           },
           p("Our admissions team is available throughout the process to answer questions, arrange campus visits where possible, and support families relocating from further afield."),
+          { type: "p", text: "Phone: 0720 406 853 / 0791 633 005", prominent: true },
           { type: "form", form: "enquiry", category: "admissions" },
         ],
       },
