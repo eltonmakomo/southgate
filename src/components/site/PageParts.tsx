@@ -137,7 +137,7 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
             return <NewsFeed key={i} />;
           case "p":
             return (
-              <p key={i} className={cn("leading-relaxed text-foreground/85", i === 0 ? "text-xl leading-relaxed text-foreground" : "text-lg")}>
+              <p key={i} className={cn("leading-relaxed text-foreground/85", i === 0 ? "text-xl leading-relaxed text-foreground" : "text-lg", b.prominent && "font-semibold text-foreground")}>
                 {b.text}
               </p>
             );
